@@ -26,7 +26,7 @@ configuration:
         lightgray: "#F3F5EF"
         gray: "#DDE4D3"
         darkgray: "#F3F5EF"
-        dark: "#9FBCA9"q
+        dark: "#9FBCA9"
         secondary: "#BC9AC1"
         tertiary: "#E2D3E4"
         highlight: rgba(143, 159, 169, 0.15)

@@ -2,7 +2,7 @@
 title: So It Begins
 draft: false
 tags:
-  - biographical
+  - personal
 created: 2026-07-11
 ---
 

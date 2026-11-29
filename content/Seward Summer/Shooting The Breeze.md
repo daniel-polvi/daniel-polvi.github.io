@@ -2,7 +2,7 @@
 title: Shooting The Breeze
 draft: false
 tags:
-  - biographical
+  - personal
 created: 2026-07-15
 ---
 

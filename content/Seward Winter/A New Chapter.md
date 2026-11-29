@@ -3,6 +3,7 @@ title: A New Chapter
 draft: true
 created: 2026-11-15
 tags:
+  - personal
 comments: true
 ---
 Winter is here in Seward and my life is much different than it was 4.5 months ago. 
@@ -17,6 +18,10 @@ I am looking forward to this unexpected development in my life. It reminds me of
 
 Too much about Dave. In a way I miss working at the Breeze inn. It was fun on occasion and now my life is so boring. I don't regret it for its already over, but I am remorseful over how I quit because I left without notice and that fucks over the other employees. Regret is a useless feeling. Reflection is good, but one learns and moves on from reflection, regret just lingers and causes grief over what has already been done and cannot be changed. 
 
-Now that I plan on leaving Alaska for a while I have been reflecting overall on my choice to come up here. It was a good choice, but I haven't made the best choices since being here. I think I've been too responsible and have neglected my social needs too much, I don't really go out and socialize ever, and I don't have any real friends here. Do I regret this? I try not to, but it's hard not to imagine how different my life would be if I had put effort into making friends and finding a community here. It would be harder to leave, and thats probably why I never did it. The plan was always to leave, now its just coming sooner than I thought. It's easier to say goodbye to people you don't love intimately and my calculus for this time in my life was take the loneliness in order to not suffer the goodbye. I am not yet convinced that this is the right way to live, but we will see after I leave. 
+Now that I plan on leaving Alaska for a while I have been reflecting overall on my choice to come up here. It was a good choice, but I haven't made the best choices since being here. I think I've been too internal and have neglected my social needs too much, I don't really go out and socialize ever, and I don't have any real friends here. Do I regret this? I try not to, but it's hard not to imagine how different my life would be if I had put effort into making friends and finding a community here. It would be harder to leave, and thats probably why I never did it. The plan was always to leave, now its just coming sooner than I thought. It's easier to say goodbye to people you don't love intimately and my calculus for this time in my life was endure the loneliness in order to not suffer the goodbye. I am not yet convinced that this is the right way to live, but we will see after I leave. 
 
-The process of leaving slo was one of grief and I didn't want to recreate that. I think this is how my parents have lived much of their lives as well. They don't have a large number of friends because they have chosen to move around so much and never put too many roots in a place. 
+Its never too late to change but it's a difficult thing. its easy to get wrapped up in an identity you feel comfortable in, and in habits that are working sufficiently. Let's break free. I want to be free. Freedom is free of the need to be free. I am not free, I feel ensnared by my cycling mind. It's a shitty situation, but somewhat definitive of my life so far. 
+
+How have I gotten through this in the past. Just doing it I guess. Being courageous isn't not being afraid, its being afraid but doing it anyway. I want to be a courageous person. Brave even. And I am in some contexts, I feel brave enough to move to a new state on my own with no job, but I am nervous to approach people in my new town and make friends. It's ridiculous and contradictory. I just think too much. I can't know it all, I really don't want to know it all but I regardless try. 
+
+Not knowing is most of the fun. If you knew everything there would be no point in doing anything. Much life if you can live forever. I heard the question the other day: how old would you choose to be if you could? I think I would live a normal amount of time. Which is a boring answer I guess but living for more than one generation would be terrible. Losing everyone you love more than one time doesn't seem worth it even if you get to find that love many times over. 

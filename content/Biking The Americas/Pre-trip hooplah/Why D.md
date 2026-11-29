@@ -3,7 +3,7 @@ title: Why
 draft: true
 created: 2026-10-07
 tags:
-  - planning
+  - bikepacking
 ---
 Why is the question, I don't know is the answer. 
 

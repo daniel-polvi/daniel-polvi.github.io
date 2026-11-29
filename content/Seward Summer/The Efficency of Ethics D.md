@@ -3,6 +3,7 @@ title: The Efficiency of Ethics D
 draft: true
 created: 2026-11-04
 tags:
+  - philosophy
 comments: true
 ---
 Argh I have been thinking so much recently about this country and my life within it; as sort of seen in the blurb [[The Algorithm]]. I think there is so much I want to write about I have been sort of paralyzed and unable to go very deep on any of it, but today I had a captivating idea about capitalism and life in America. 

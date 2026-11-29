@@ -3,6 +3,8 @@ title: On Happiness
 draft: false
 created: 2026-09-12
 tags:
+  - personal
+  - philosophy
 ---
 Today one of my coworkers asked me, "Dan, why do you look so sad all the time?". I have been asked this question several times in my life, and it always makes me pause. 
 

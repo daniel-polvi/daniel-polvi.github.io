@@ -3,7 +3,8 @@ title: The Algorithm
 draft: false
 created: 2026-09-14
 tags:
-  - Philosophy
+  - philosophy
+  - ethics
 ---
 Just found out about Substack the other day. Totally could post on there and probably make money if I spam essays. Could be worth it. But, I hate algorithms and I refuse to subject anyone to relentless suggestion. I do not want my thoughts to be tainted by the U.S. capitalist disease any more than they already are. 
 

@@ -2,7 +2,7 @@
 title: First Impressions on Life in Alaska
 draft: false
 tags:
-  - biographical
+  - personal
 created: 2026-07-09
 ---
 

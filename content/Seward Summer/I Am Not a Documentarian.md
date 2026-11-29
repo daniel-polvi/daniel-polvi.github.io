@@ -3,7 +3,7 @@ title: I Am Not a Documentarian
 draft: false
 created: 2026-09-21
 tags:
-  - Philosophy
+  - philosophy
 ---
 Should I call this a disclaimer or a philosophical exposé. Probably the latter. 
 

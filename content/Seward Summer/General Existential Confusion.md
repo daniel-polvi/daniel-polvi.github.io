@@ -2,7 +2,7 @@
 title: General Existential Confusion
 draft: false
 tags:
-  - biographical
+  - personal
 created: 2026-07-23
 ---
 

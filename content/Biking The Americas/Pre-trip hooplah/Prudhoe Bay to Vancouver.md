@@ -3,7 +3,7 @@ title: Prudhoe Bay to Vancouver
 draft: false
 created: 2026-09-10
 tags:
-  - planning
+  - bikepacking
 ---
 The first section has been scratched out. 
 

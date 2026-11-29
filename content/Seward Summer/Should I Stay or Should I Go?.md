@@ -3,8 +3,7 @@ title: Should I Stay or Should I Go?
 draft: false
 created: 2026-09-02
 tags:
-  - biographical
-  - psychological
+  - personal
 ---
 See title. 
 

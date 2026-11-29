@@ -3,7 +3,6 @@ title: Me
 draft: false
 created: 2026-10-16
 tags:
-  - biographical
 comments: true
 ---
 Daniel James Polvi is my name, 

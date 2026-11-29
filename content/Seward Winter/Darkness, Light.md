@@ -3,6 +3,8 @@ title: Darkness, Light
 draft: false
 created: 2026-11-13
 tags:
+  - personal
+  - philosophy
 comments: true
 ---
 Its so freaking dark here all the time. 

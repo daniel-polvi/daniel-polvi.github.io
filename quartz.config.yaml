@@ -24,9 +24,9 @@ configuration:
       lightMode:
         light: "#323B24"
         lightgray: "#F3F5EF"
-        gray: "#b8b8b8"
+        gray: "#DDE4D3"
         darkgray: "#F3F5EF"
-        dark: "#2b2b2b"
+        dark: "#CFB6D2"
         secondary: "#284b63"
         tertiary: "#84a59d"
         highlight: rgba(143, 159, 169, 0.15)

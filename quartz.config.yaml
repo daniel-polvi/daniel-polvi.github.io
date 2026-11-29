@@ -214,11 +214,6 @@ plugins:
         categoryId: DIC_kwDOSwZgls4DIrG1
         lang: en
         reactionsEnabled: false
-    layout:
-      byPageType:
-        folder:
-          exclude: 
-            - comments
       position: afterBody
       priority: 10
   - source: github:quartz-community/footer
@@ -280,11 +275,13 @@ layout:
     content: {}
     folder:
       exclude:
+        - comments
         - reader-mode
       positions:
         right: []
     tag:
       exclude:
+        - comments
         - reader-mode
       positions:
         right: []

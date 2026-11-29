@@ -27,8 +27,8 @@ configuration:
         gray: "#DDE4D3"
         darkgray: "#F3F5EF"
         dark: "#CFB6D2"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
+        secondary: "#BC9AC1"
+        tertiary: "#CFB6D2"
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#fff23688"
       darkMode:

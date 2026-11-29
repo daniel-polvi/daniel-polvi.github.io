@@ -1,9 +1,9 @@
 ---
 title: This website
 draft: false
-created: 2026-10-16
+subtitle:
 tags:
-comments: true
+comments: false
 ---
 This website is a collection of documents about life through the perspective of [[me]]. 
 

@@ -1,9 +1,9 @@
 ---
 title: Me
 draft: false
-created: 2026-10-16
+subtitle:
 tags:
-comments: true
+comments: false
 ---
 Daniel James Polvi is my name, 
 
